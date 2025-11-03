@@ -1,0 +1,78 @@
+guests.splice(0, 1, 'BRUTUS');
+['ANTONY']
+guests
+(4) ['BRUTUS', 'CICERO', 'CASSIUS', 'CLEOPATRA']
+guests.splice(1,0, 'ANTONY');
+[]
+guests
+(5) ['BRUTUS', 'ANTONY', 'CICERO', 'CASSIUS', 'CLEOPATRA']
+
+
+QA1:const myArray = ["BRUTUS"]
+
+if (myArray[0] === "BRUTUS") {
+    console.log("Success: 'brutus' is at the beginning of the array.");
+}
+
+else {
+    console.log( "FAILED: 'brutus' is not the first element.");
+}
+
+
+guests
+(4) ['ANTONY', 'CICERO', 'CASSIUS', 'CLEOPATRA']
+guests.splice(5,0, 'AUGUSTUS', 'LUCIA');
+[]
+guests
+(6) ['ANTONY', 'CICERO', 'CASSIUS', 'CLEOPATRA', 'AUGUSTUS', 'LUCIA']
+
+
+
+
+const invitedGuests = ['ANTONY', 'CICERO', 'SPARTACUS', 'CASSIUS', 'CLEOPATRA'];
+
+const invitedGuest = ['SPARTACUS'];
+
+const position = invitedGuests.indexOf(invitedGuest);
+
+if (position !== -1) {
+    console.log(`${invitedGuest} has been invited.`);
+    console.log (`He is at position (index) ${position} on the list.`);
+    console.log(`Human-readable position: ${position + 1}`); 
+}
+
+else{
+    console.log(`${invitedGuest} has not been invited.`);
+} 
+
+
+
+QA2: Reference Error
+
+
+guests
+(4) ['ANTONY', 'CICERO', 'CASSIUS', 'CLEOPATRA']
+guests.splice(2,1);
+['CASSIUS']
+guests
+(3) ['ANTONY', 'CICERO', 'CLEOPATRA']
+
+
+
+const specialInvites = [
+    ['ANTONY'], 
+    ['CICERO'],
+    ['CASSIUS'],
+    ['CLEOPATRA']
+]
+
+
+
+guests
+(4) ['ANTONY', 'CICERO', 'CASSIUS', 'CLEOPATRA']
+guests.sort()
+(4) ['ANTONY', 'CASSIUS', 'CICERO', 'CLEOPATRA']
+guests.splice(0,0, 'BRUTUS');
+[]
+guests
+(5) ['BRUTUS', 'ANTONY', 'CASSIUS', 'CICERO', 'CLEOPATRA']
